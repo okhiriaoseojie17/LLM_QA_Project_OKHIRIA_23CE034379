@@ -1,0 +1,6 @@
+Name: YOUR NAME HERE
+Matric number: YOUR MATRIC NUMBER HERE
+Live URL: https://replace-with-your-deployed-app-url
+GitHub repo: https://github.com/yourusername/LLM_QA_Project_yourName_matricNo
+
+Please replace the placeholders above with your details after deploying.
